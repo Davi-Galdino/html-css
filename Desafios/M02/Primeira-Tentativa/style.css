@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap');
+/* font-family: "Open Sans", sans-serif;
+   font-family: "Oswald", sans-serif;  */
+
+@font-face {
+    font-family: 'Android';
+    src: url(fontes/idroid.otf) format('opentype');
+}
+
+
+* {
+    font-family: "Open Sans", sans-serif;
+    margin: 0;
+}
+
+body {
+    background-color: #E8E7C2;
+}
+
+header {
+    width: 100%;
+    background-image: linear-gradient(to bottom, #269E59, #0D341E);
+    color: white;
+    text-align: center;
+    padding: 1px;
+}
+
+header>h1 {
+    font-family: "Oswald", sans-serif;
+    font-weight: normal;
+    margin: 30px 10px 10px 10px;
+    text-shadow: 1px 1px 1px #0D341E;
+}
+
+header > nav {
+    text-align: start;
+}
+
+header > p {
+    margin-bottom: 20px;
+}
+
+.menu {
+    color: #cfffe4;
+    text-decoration: none;
+    margin: 5px;
+    padding: 10px 10px 0px 10px ;
+    transition: 0s;
+}
+
+.menu:hover {
+    background-color: #269E59;
+    color: #0a2716;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+
+}
+
+main {
+    margin: auto;
+    background-color: white;
+    width: 850px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+    padding: 10px;
+}
+
+ul {
+    list-style-image: url('imagens/check.png');
+}
+
+h2, h3 {
+    font-family: Android, Oswald, sans-serif;
+    color: #0D341E;
+    margin: 10px
+}
+
+h3 {
+    font-weight: normal;
+    background-image: linear-gradient(to right, #4dd18685, white);
+    padding-left: 5px;
+}
+
+.indented {
+    text-indent: 2em;
+    margin: 10px;
+    text-align: justify;
+}
+
+.external-link {
+    padding: 0 5px;
+    color: #0D341E;
+    font-weight: bold;
+    background-color: #4dd18685;
+    text-decoration: none;
+}
+
+.external-link:hover {
+    text-decoration: underline;
+}
+
+.external-link::after {
+    content: " \1F517";
+}
+
+picture {
+    max-width: 100%;
+}
+
+.responsive {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.video-container {
+    margin-bottom: 10px;
+    background-color: #124B2B;
+}
+
+iframe {
+    display: block;
+    padding: 1em;
+    margin: auto;
+    width: 95%;  
+    height: auto;          
+    aspect-ratio: 16 / 9;  
+}
+
+.extra {
+    width: 100%;
+    background-color: #7FE1A9;
+    padding-bottom: 10px;
+    border-radius: 10px;
+}
+
+.extra > .external-link {
+    background-color: none;
+}
+
+h4 {
+    padding: 5px 7px;
+    color: white;
+    text-align: start;
+    font-size: 1.1em;
+    font-weight: 600;
+    background-image: none;
+    background-color: #124B2B;
+    border-radius: 10px 10px 0px 0px;
+}
+
+footer {
+    background-color: #0a2716;
+    color: #fff;
+    text-align: center;
+    margin-top: 10px;
+    padding: 5px;
+}
